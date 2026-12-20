@@ -1,0 +1,13 @@
+account_id,account_name,segment,industry,region,acquisition_channel,signup_date
+ACC-101,Northstar Logistics,Mid-Market,Supply Chain,North America,Inbound,2025-07-05
+ACC-102,Vanguard FinTech Labs,Enterprise,Financial Services,North America,Outbound,2025-07-12
+ACC-103,Kinetix Retail Group,SMB,Retail,Europe,Product-Led,2025-07-18
+ACC-104,Meridian Health Systems,Enterprise,Healthcare Tech,North America,Outbound,2025-08-03
+ACC-105,BrightPath EdTech,SMB,Education,APAC,Partner,2025-08-14
+ACC-106,Cobalt Cloud Security,Mid-Market,Cybersecurity,Europe,Inbound,2025-08-22
+ACC-107,Silverline Manufacturing,Mid-Market,Industrial,North America,Outbound,2025-09-04
+ACC-108,PixelCraft Media,SMB,Media,APAC,Product-Led,2025-09-16
+ACC-109,Aether BioAnalytics,Enterprise,Biotech,Europe,Outbound,2025-10-02
+ACC-110,Harborview Property Co,Mid-Market,Real Estate,North America,Partner,2025-10-15
+ACC-111,Zenith Commerce,SMB,E-Commerce,APAC,Inbound,2025-11-06
+ACC-112,Stratos Energy Grid,Enterprise,Utilities,North America,Outbound,2025-11-19
